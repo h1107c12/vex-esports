@@ -6,6 +6,7 @@ import p5 from "../assets/logos/p5.png"
 import p6 from "../assets/logos/p6.png"
 import p7 from "../assets/logos/p7.png"
 import p8 from "../assets/logos/p8.png"
+import studiusLogo from "../assets/logos/studius.png"
 
 import detail1 from "../assets/partners/detail1.png"
 import detail2 from "../assets/partners/detail2.png"
@@ -18,6 +19,35 @@ import detail8 from "../assets/partners/detail8.png"
 import detail9 from "../assets/partners/detail9.png"
 
 const partnersData = [
+  {
+    id: 9,
+    active: true,
+    logo: studiusLogo,
+    name: "스터디어스 (STUDIUS)",
+    website: "http://studius.kr",
+    logoWidth: 240,
+    logoHeight: 160,
+    details: [
+      {
+        image: studiusLogo,
+        text: `스터디어스(STUDIUS)는 학점은행제를 활용한 학위 취득과 진학, 자격 준비를 위한 학습 설계를 안내하는 교육 상담 브랜드입니다. 현재 보유한 학점과 학습 이력, 앞으로의 목표를 바탕으로 필요한 학습 과정을 함께 살펴봅니다.
+
+주요 상담 분야
+
+- 학점은행제 학위 취득: 학위 취득에 필요한 학점을 확인하고 개인별 학습 계획을 설계합니다.
+
+- 산업기사·기사 응시자격: 목표 자격의 응시요건과 현재 학력을 확인하고, 학점은행제를 활용한 학점 이수 방향을 안내합니다.
+
+- 대학원 진학·편입 코칭: 지원하려는 학교와 전형의 요건을 살펴보고 필요한 학력과 준비 과정을 함께 정리합니다.
+
+- 입영연기 관련 학습 설계: 개인의 상황과 관련 제도를 확인하며 학점은행제 학습 계획을 상담합니다.
+
+- 유학·어학 과정: 희망하는 진학 방향과 학습 목적에 맞춰 유학 및 어학 과정 준비를 상담합니다.
+
+학업과 진로의 다음 단계를 준비하는 분들이 자신의 상황에 맞는 계획을 세울 수 있도록 돕습니다. 과정별 적용 요건과 진행 가능 여부는 개별 상담을 통해 확인할 수 있습니다.`,
+      },
+    ],
+  },  
 //   {
 //     id: 1,
 //     logo: p1,
@@ -51,6 +81,7 @@ const partnersData = [
   },
   {
     id: 3,
+    active: false,
     logo: p3,
     name: "후메이드디스 (WHO MADE THIS)",
     website: "https://smartstore.naver.com/whomadethis/category/33yXHi5W1ge4iB2QWSTyG_ALL_PRODUCT?cp=1",
@@ -162,4 +193,4 @@ Enjoy the Ovenmaru.`,
   },
 ]
 
-export default partnersData
+export default partnersData.filter((partner) => partner.active !== false)
