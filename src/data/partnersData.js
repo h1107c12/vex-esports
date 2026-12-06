@@ -51,6 +51,7 @@ const partnersData = [
   },
   {
     id: 3,
+    active: false,
     logo: p3,
     name: "후메이드디스 (WHO MADE THIS)",
     website: "https://smartstore.naver.com/whomadethis/category/33yXHi5W1ge4iB2QWSTyG_ALL_PRODUCT?cp=1",
@@ -162,4 +163,4 @@ Enjoy the Ovenmaru.`,
   },
 ]
 
-export default partnersData
+export default partnersData.filter((partner) => partner.active !== false)
