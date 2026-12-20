@@ -1,0 +1,258 @@
+.vex-academy {
+  padding: 100px 24px;
+  background:
+    radial-gradient(ellipse at 15% 10%, #18315a66, transparent 45%),
+    radial-gradient(ellipse at 90% 80%, #39205b55, transparent 45%),
+    #050916;
+  color: #eef3ff;
+  scroll-margin-top: 120px;
+}
+
+.vex-academy,
+.vex-academy * {
+  box-sizing: border-box;
+}
+
+.vex-academy__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vex-academy__heading {
+  text-align: center;
+}
+
+.vex-academy__eyebrow {
+  color: #8bcfff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.vex-academy__heading h2 {
+  margin: 18px 0;
+  color: #f2f5ff;
+  font-size: clamp(28px, 4.5vw, 48px);
+  line-height: 1.4;
+  letter-spacing: -0.04em;
+  word-break: keep-all;
+}
+
+.vex-academy__heading > p {
+  margin: 0;
+  color: #acbdd9;
+  font-size: 16px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.vex-academy__tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 36px 0;
+}
+
+.vex-academy__tabs button {
+  min-height: 48px;
+  padding: 12px 28px;
+  border: 1px solid #586586;
+  border-radius: 999px;
+  background: #111b30;
+  color: #bbc9e4;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.vex-academy__tabs button[aria-pressed="true"] {
+  border-color: #a3b8ff;
+  background: linear-gradient(110deg, #205d98, #65449b);
+  color: #fff;
+}
+
+.vex-academy__introduction {
+  max-width: 850px;
+  margin: 0 auto 36px;
+  padding: 28px;
+  border: 1px solid #647eab44;
+  border-radius: 18px;
+  background: #101a2d;
+  text-align: center;
+}
+
+.vex-academy__introduction h3 {
+  margin: 0 0 18px;
+  color: #d9e8ff;
+  font-size: clamp(20px, 2.5vw, 26px);
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.vex-academy__introduction p {
+  margin: 12px 0 0;
+  color: #b9c7df;
+  font-size: 14px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.vex-academy__courses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.vex-academy__card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #536b9959;
+  border-radius: 20px;
+  background: #0c1425;
+}
+
+.vex-academy__card-heading {
+  padding: 26px;
+  border-bottom: 1px solid #536b9938;
+  background: linear-gradient(130deg, #17365d, #282043);
+}
+
+.vex-academy__card-heading > span {
+  color: #9dcaff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.vex-academy__card-heading h4 {
+  margin: 12px 0 10px;
+  color: #fff;
+  font-size: 28px;
+  line-height: 1.4;
+}
+
+.vex-academy__card-heading > p {
+  margin: 0;
+  color: #c4d3ee;
+  font-size: 14px;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+.vex-academy__card-body {
+  padding: 26px;
+}
+
+.vex-academy__audience {
+  margin: 0 0 16px;
+  color: #9fcbff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+.vex-academy__description {
+  margin: 0;
+  color: #b9c5dd;
+  font-size: 14px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.vex-academy__lessons {
+  margin: 26px 0 0;
+  padding-left: 22px;
+}
+
+.vex-academy__lessons li {
+  padding-left: 6px;
+  color: #89b9ff;
+}
+
+.vex-academy__lessons li + li {
+  margin-top: 22px;
+}
+
+.vex-academy__lessons h5 {
+  margin: 0 0 7px;
+  color: #e3ecff;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.vex-academy__lessons p {
+  margin: 0;
+  color: #acbbd5;
+  font-size: 13px;
+  line-height: 1.85;
+  word-break: keep-all;
+}
+
+.vex-academy__footer {
+  margin-top: 36px;
+  text-align: center;
+}
+
+.vex-academy__footer p {
+  margin: 0 0 22px;
+  color: #b7c6df;
+  font-size: 14px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.vex-academy__footer a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 14px 28px;
+  border: 1px solid #9eacff;
+  border-radius: 999px;
+  background: linear-gradient(110deg, #176788, #6944a4);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.vex-academy :is(button, a):focus-visible {
+  outline: 3px solid #a1ddff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+  .vex-academy__courses {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .vex-academy {
+    padding: 72px 18px;
+  }
+
+  .vex-academy__tabs {
+    gap: 10px;
+    margin: 28px 0;
+  }
+
+  .vex-academy__tabs button {
+    padding: 12px 22px;
+    font-size: 13px;
+  }
+
+  .vex-academy__introduction {
+    padding: 22px 18px;
+    text-align: left;
+  }
+
+  .vex-academy__card-heading,
+  .vex-academy__card-body {
+    padding: 22px;
+  }
+}
