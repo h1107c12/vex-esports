@@ -9,7 +9,7 @@ const streamersData = [
     id: "yapzzu",
     name: "얍쭈",
     image: yapzzu,
-    postUrl: "",
+    postUrl: "https://www.instagram.com/share/BpXiASg0pn",
     channels: [
       {
         label: "치지직",
