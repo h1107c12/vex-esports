@@ -436,3 +436,17 @@
     max-width: 300px;
   }
 }
+/* 좌우 배치에서 본문 높이를 기준으로 이미지 중앙 정렬 */
+@media (min-width: 901px) {
+  .partner-modal__body--single .partner-modal__card {
+    align-items: center;
+  }
+
+  .partner-modal__body--single .partner-modal__image-wrap {
+    align-self: center;
+  }
+
+  .partner-modal__body--single .partner-modal__text {
+    align-self: center;
+  }
+}
