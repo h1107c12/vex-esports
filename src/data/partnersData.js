@@ -7,6 +7,7 @@ import p6 from "../assets/logos/p6.png"
 import p7 from "../assets/logos/p7.png"
 import p8 from "../assets/logos/p8.png"
 import studiusLogo from "../assets/logos/studius.png"
+import zowieLogo from "../assets/logos/zowie.png"
 
 import detail1 from "../assets/partners/detail1.png"
 import detail2 from "../assets/partners/detail2.png"
@@ -19,6 +20,36 @@ import detail8 from "../assets/partners/detail8.png"
 import detail9 from "../assets/partners/detail9.png"
 
 const partnersData = [
+    {
+    id: 10,
+    active: true,
+    logo: zowieLogo,
+    name: "벤큐 조위 (ZOWIE)",
+    website: "https://zowie.benq.com/ko-kr/index.html",
+    logoWidth: 240,
+    logoHeight: 120,
+    details: [
+      {
+        image: zowieLogo,
+        text: `벤큐 조위(ZOWIE)는 e스포츠 플레이어를 위한 게이밍 장비 브랜드입니다. 게이밍 모니터와 마우스, 마우스패드 등 실제 플레이에 사용하는 제품을 선보이고 있습니다.
+
+게임에 집중할 수 있는 플레이 환경
+
+화면을 확인하고 상대의 움직임에 반응하는 순간부터 마우스를 움직이는 작은 동작까지. 조위는 플레이어가 사용하는 장비와 경기 환경을 함께 살펴봅니다.
+
+게이밍 모니터
+빠르게 변화하는 게임 화면을 확인하고 플레이에 집중할 수 있도록 설계된 모니터 제품군을 제공합니다.
+
+게이밍 마우스
+손에 맞는 형태와 그립을 고려해 플레이어가 자신의 사용 방식에 맞는 제품을 선택할 수 있도록 다양한 마우스를 선보입니다.
+
+마우스패드와 액세서리
+마우스 움직임과 사용 환경에 맞춰 선택할 수 있는 마우스패드 및 관련 제품을 제공합니다.
+
+제품별 사양과 자세한 정보는 벤큐 조위 공식 홈페이지에서 확인해 주세요.`,
+      },
+    ],
+  },
   {
     id: 9,
     active: true,
