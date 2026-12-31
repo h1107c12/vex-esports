@@ -144,3 +144,138 @@
   .vex-vp__details-divider { height: 17px; }
   .vex-vp__footer { padding: 2px 12px; font-size: 11px; }
 }
+/* 알림 1면 / 2면 선택 */
+.vex-vp__pages {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 12px 14px;
+  border-bottom: 1px solid #5069a35c;
+  background: #0d1730;
+}
+
+.vex-vp__pages button {
+  min-height: 44px;
+  padding: 9px 8px;
+  border: 1px solid #54688b;
+  border-radius: 9px;
+  background: #15223c;
+  color: #bdcceb;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.vex-vp__pages button[aria-pressed="true"] {
+  background: linear-gradient(110deg, #2c547e, #66458e);
+  border-color: #abbaff;
+  color: #fff;
+}
+
+/* 프로 시드 확정 알림 */
+.vex-vp .vex-vp__seed {
+  padding-top: 42px;
+  background:
+    radial-gradient(
+      ellipse at 100% 0,
+      #79232f55,
+      transparent 60%
+    ),
+    #080e1e;
+}
+
+.vex-vp__seed-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #a8c6ee;
+}
+
+.vex-vp .vex-vp__seed h2 {
+  margin: 16px 0 20px;
+  font-size: clamp(21px, 5vw, 28px);
+  line-height: 1.5;
+  letter-spacing: -0.03em;
+}
+
+.vex-vp .vex-vp__seed h2 strong {
+  font-size: 1.35em;
+  background: linear-gradient(100deg, #fff, #b7d5ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* 포스터 전체가 잘리지 않도록 표시 */
+.vex-vp__seed-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 48dvh;
+  object-fit: contain;
+  margin: 0 auto 20px;
+}
+
+.vex-vp__seed-copy {
+  margin: 20px 0;
+  color: #c8d6ef;
+  font-size: 13px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.vex-vp__seed-copy > p {
+  margin: 16px 0;
+}
+
+.vex-vp__seed-copy .vex-vp__seed-highlight {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.vex-vp__seed-points {
+  padding: 14px;
+  border: 1px solid #687ca35c;
+  border-radius: 12px;
+  background: #15213a;
+}
+
+.vex-vp__seed-points p {
+  margin: 6px 0;
+  color: #e5eeff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.vex-vp .vex-vp__seed .vex-vp__apply {
+  font-size: 14px;
+}
+
+.vex-vp__next {
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 10px 0;
+  border: 0;
+  background: none;
+  color: #afbee0;
+  font-size: 12px;
+}
+
+@media (max-width: 380px) {
+  .vex-vp__pages {
+    gap: 6px;
+    padding: 10px;
+  }
+
+  .vex-vp__pages button {
+    font-size: 11px;
+  }
+
+  .vex-vp__seed-copy .vex-vp__seed-highlight {
+    font-size: 15px;
+  }
+}
